@@ -1,0 +1,134 @@
+{
+  "origin": "original-fictional-fixtures",
+  "summary": {
+    "queries": 5,
+    "open": 2,
+    "closed": 2,
+    "review": 1
+  },
+  "tzdata_version": "2026.6",
+  "status": "review",
+  "queries": [
+    {
+      "query": "2027-01-01T05:30:00Z",
+      "utc": "2027-01-01T05:30:00+00:00",
+      "local": "2027-01-01T00:30:00-05:00",
+      "zone": "America/New_York",
+      "source_url": "https://guides.example.test/web-opening-hours-resolver",
+      "status": "closed",
+      "evidence": [
+        {
+          "date": "2027-01-01",
+          "kind": "dated_exception",
+          "state": "closed"
+        }
+      ],
+      "reason": "dated_exception_overrides_all_carry"
+    },
+    {
+      "query": "2027-01-02T05:30:00Z",
+      "utc": "2027-01-02T05:30:00+00:00",
+      "local": "2027-01-02T00:30:00-05:00",
+      "zone": "America/New_York",
+      "source_url": "https://guides.example.test/web-opening-hours-resolver",
+      "status": "closed",
+      "evidence": [
+        {
+          "date": "2027-01-02",
+          "kind": "weekly",
+          "window": [
+            "09:00",
+            "12:00"
+          ],
+          "start_utc": "2027-01-02T14:00:00+00:00",
+          "end_utc": "2027-01-02T17:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "kind": "weekly",
+          "window": [
+            "22:00",
+            "02:00"
+          ],
+          "start_utc": "2027-01-03T03:00:00+00:00",
+          "end_utc": "2027-01-03T07:00:00+00:00"
+        }
+      ],
+      "reason": "outside_declared_intervals"
+    },
+    {
+      "query": "2027-01-03T04:00:00Z",
+      "utc": "2027-01-03T04:00:00+00:00",
+      "local": "2027-01-02T23:00:00-05:00",
+      "zone": "America/New_York",
+      "source_url": "https://guides.example.test/web-opening-hours-resolver",
+      "status": "open",
+      "evidence": [
+        {
+          "date": "2027-01-02",
+          "kind": "weekly",
+          "window": [
+            "09:00",
+            "12:00"
+          ],
+          "start_utc": "2027-01-02T14:00:00+00:00",
+          "end_utc": "2027-01-02T17:00:00+00:00"
+        },
+        {
+          "date": "2027-01-02",
+          "kind": "weekly",
+          "window": [
+            "22:00",
+            "02:00"
+          ],
+          "start_utc": "2027-01-03T03:00:00+00:00",
+          "end_utc": "2027-01-03T07:00:00+00:00"
+        }
+      ],
+      "reason": "inside_declared_half_open_interval"
+    },
+    {
+      "query": "2027-01-03T15:00:00Z",
+      "utc": "2027-01-03T15:00:00+00:00",
+      "local": "2027-01-03T10:00:00-05:00",
+      "zone": "America/New_York",
+      "source_url": "https://guides.example.test/web-opening-hours-resolver",
+      "status": "review",
+      "evidence": [
+        {
+          "date": "2027-01-02",
+          "kind": "previous_day",
+          "window": [
+            "22:00",
+            "02:00"
+          ],
+          "start_utc": "2027-01-03T03:00:00+00:00",
+          "end_utc": "2027-01-03T07:00:00+00:00"
+        }
+      ],
+      "reason": "uncertain_relevant_rule"
+    },
+    {
+      "query": "2027-01-04T14:00:00Z",
+      "utc": "2027-01-04T14:00:00+00:00",
+      "local": "2027-01-04T09:00:00-05:00",
+      "zone": "America/New_York",
+      "source_url": "https://guides.example.test/web-opening-hours-resolver",
+      "status": "open",
+      "evidence": [
+        {
+          "date": "2027-01-04",
+          "kind": "weekly",
+          "window": [
+            "09:00",
+            "17:00"
+          ],
+          "start_utc": "2027-01-04T14:00:00+00:00",
+          "end_utc": "2027-01-04T22:00:00+00:00"
+        }
+      ],
+      "reason": "inside_declared_half_open_interval"
+    }
+  ],
+  "scope": "published schedule evaluation only; no real-time opening guarantee"
+}

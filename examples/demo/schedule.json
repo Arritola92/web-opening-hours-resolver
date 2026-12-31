@@ -1,0 +1,70 @@
+{
+  "zone": "America/New_York",
+  "week": {
+    "0": {
+      "state": "open",
+      "windows": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ]
+    },
+    "1": {
+      "state": "open",
+      "windows": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ]
+    },
+    "2": {
+      "state": "closed",
+      "windows": []
+    },
+    "3": {
+      "state": "open",
+      "windows": [
+        [
+          "22:00",
+          "02:00"
+        ]
+      ]
+    },
+    "4": {
+      "state": "open",
+      "windows": [
+        [
+          "22:00",
+          "02:00"
+        ]
+      ]
+    },
+    "5": {
+      "state": "open",
+      "windows": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "22:00",
+          "02:00"
+        ]
+      ]
+    },
+    "6": {
+      "state": "unknown",
+      "windows": []
+    }
+  },
+  "exceptions": {
+    "2027-01-01": {
+      "state": "closed",
+      "windows": []
+    }
+  },
+  "source_url": "https://guides.example.test/web-opening-hours-resolver",
+  "source_html_sha256": "e9e0cc744f57e3d834c0365a3f1b1b2aa190242ec5856e0710ce252760211dc1"
+}

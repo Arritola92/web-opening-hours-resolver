@@ -1,0 +1,16 @@
+{
+  "title": "Resolve Published Opening Hours for a Specific Time",
+  "meta_title": "Resolve Published Opening Hours for a Specific Time",
+  "description": "Evaluate explicit weekly opening hours and dated exceptions for a supplied instant, preserving time-zone evidence and ambiguous boundary cases for review.",
+  "slug": "web-opening-hours-resolver",
+  "date": "2026-12-31",
+  "status": "draft",
+  "author": "repository-owner",
+  "keywords": [
+    "web opening hours resolver",
+    "python",
+    "web data",
+    "nstdata"
+  ],
+  "canonical_url": "https://github.com/Arritola92/web-opening-hours-resolver"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "web-opening-hours-resolver",
+  "description": "Evaluate explicit weekly opening hours and dated exceptions for a supplied instant, preserving time-zone evidence and ambiguous boundary cases for review.",
+  "language": "English",
+  "topics": [
+    "python",
+    "web-scraping",
+    "nstdata"
+  ]
+}
